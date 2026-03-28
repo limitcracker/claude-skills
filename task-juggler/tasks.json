@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "version": "2.0",
+    "strategy": "gut_roi",
+    "last_updated": "2026-03-28"
+  },
+
+  "period": {
+    "label": "Current period",
+    "notes": "Update when your resource availability changes",
+    "weights": {
+      "time":   2,
+      "money":  1,
+      "energy": 2,
+      "social": 1
+    }
+  },
+
+  "pylons": [
+    { "id": "career",   "name": "Career",   "color": "#c4411c", "level": 5, "target": 8 },
+    { "id": "health",   "name": "Health",   "color": "#1a9a5a", "level": 5, "target": 9 },
+    { "id": "creative", "name": "Creative", "color": "#9b4ac4", "level": 3, "target": 7 },
+    { "id": "learning", "name": "Learning", "color": "#2563a8", "level": 4, "target": 8 },
+    { "id": "social",   "name": "Social",   "color": "#2aaac4", "level": 5, "target": 8 },
+    { "id": "finance",  "name": "Finance",  "color": "#e08c1a", "level": 4, "target": 8 },
+    { "id": "projects", "name": "Projects", "color": "#c42a6a", "level": 3, "target": 8 },
+    { "id": "future",   "name": "Future",   "color": "#888888", "level": 2, "target": 9 }
+  ],
+
+  "tasks": [
+    {
+      "id": "t001",
+      "title": "Example task — replace with your own",
+      "pylon": "career",
+      "state": "not started",
+      "attributes": {
+        "urgency":   5,
+        "value":     5,
+        "influence": 3,
+        "interest":  4
+      },
+      "resources": {
+        "time":   2,
+        "money":  0,
+        "energy": 2,
+        "social": 0
+      },
+      "leverage": false,
+      "deps": [],
+      "duration": 1,
+      "notes": "This is a placeholder. Delete it and add your real tasks.",
+      "created": "2026-03-28",
+      "completed": null
+    }
+  ]
+}
