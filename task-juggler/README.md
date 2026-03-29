@@ -13,7 +13,7 @@ A Claude Skill for managing tasks across life areas (Pylons). Instead of a to-do
 - Claude **scores and ranks** tasks automatically using a formula you can tune
 - Pylons inherit their score from the tasks they contain
 - Switch **ranking strategies** on the fly — or ask Claude to create a custom one
-- Also includes a **CLI tool** (`tjg.py`) to manage tasks from the terminal
+- Also includes a **CLI tool** (`tj.py`) to manage tasks from the terminal
 
 ---
 
@@ -80,12 +80,12 @@ Add your own: just ask Claude — `"Create a strategy that prioritises tasks und
 ## CLI tool (optional)
 
 ```bash
-python tjg.py show                          # list all tasks + pylon stats
-python tjg.py show --pylon career --sort urgency --desc
-python tjg.py add "Fix CV" --pylon career --urgency 8 --value 7
-python tjg.py done t001
-python tjg.py update t002 --urgency 9 --state started
-python tjg.py delete t003
+python tj.py show                          # list all tasks + pylon stats
+python tj.py show --pylon career --sort urgency --desc
+python tj.py add "Fix CV" --pylon career --urgency 8 --value 7
+python tj.py done t001
+python tj.py update t002 --urgency 9 --state started
+python tj.py delete t003
 ```
 
 ---
@@ -98,7 +98,7 @@ task-juggler/
 ├── SKILL.md        ← Scoring logic + triggers
 ├── strategies.md   ← Pluggable ranking engines
 ├── tasks.json      ← Your pylons + tasks + period weights
-├── tjg.py          ← CLI tool
+├── tj.py           ← CLI tool
 └── README.md
 ```
 
